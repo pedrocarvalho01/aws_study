@@ -1,0 +1,26 @@
+Amazon SageMaker
+
+Build, train, and deploy ML models for any use case with fully managed infrastructure, tools, and workflows.
+
+Amazon SageMaker helps you solve data challenges by providing a comprehensive ML platform that helps build, train, and deploy ML models.
+
+After building and integrating ML algorithms, SageMaker provides tools to monitor the performance of deployed models, track metrics, and set up alarms.
+
+
+Amazon SageMaker provides the following features:
+
+Data cleaning and transformation is taken care of using data preprocessing tools. 
+Access, label, and process large amounts of structured data and unstructured data to ensure it's ready for ML.
+Offers built-in ML algorithms that are optimized for performance and can be conveniently applied to predictive analytics tasks. 
+Provides the option to create custom ML models. 
+You can deploy predictive models as a highly available and scalable endpoint. 
+Conveniently integrate your model predictions into other applications or websites to make predictions on new data.
+
+![alt text](image-3.png)
+
+With Amazon SageMaker, you can connect with multiple data sources, and then prepare and transform the data. Use transformed data to build, train, and fine-tune ML models, which can then be used for predictive analysis.
+
+
+Amazon SageMaker JumpStart
+Amazon SageMaker JumpStart is an ML hub with foundation models, built-in algorithms, and prebuilt ML solutions. 
+

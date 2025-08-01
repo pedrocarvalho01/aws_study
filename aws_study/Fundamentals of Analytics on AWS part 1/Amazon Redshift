@@ -1,0 +1,35 @@
+Amazon Redshift
+
+Best price-performance for cloud data warehousing
+
+Amazon Redshift is a cloud-based data warehouse service on AWS. Amazon Redshift analyzes structured and semistructured data from databases, data lakes, and data warehouses to deliver the best price performance at any scale. 
+
+You can use Amazon Redshift's capabilities to run analytics on structured data within the data warehouse.
+
+When using additional features like Amazon Redshift Spectrum, you can also analyze semistructured data stored in Amazon S3 data lakes, providing a comprehensive analytics solution.
+
+Another key advantage of the AWS services is the ability to use everything in the data lake for ML and real-time analytics to accurately predict future outcomes.
+
+
+Amazon Redshift provides the following features:
+
+Analyzes your data across operational databases, data lakes, and data warehouse
+Provides AWS services integration with AWS databases, analytics, and ML services
+Queries live data across organizations, accounts, and Regions
+Automatically optimizes data warehouse
+Provides fully managed, serverless options 
+
+Amazon Redshift provides the following benefits:
+
+Ability to run and scale analytics quickly on all your data without managing your data warehouse infrastructure
+Data sharing of live data with users
+Price-performance at scale
+Self-service analytics
+Straightforward data ingestion
+Data science and ML
+Secure and reliable analytics
+
+
+Amazon Redshift uses SQL to analyze a variety of structured and semistructured data across data warehouses, operational databases, and data lakes. The outputs of Amazon Redshift are used to visualize data, make predictions, and help build applications.
+
+

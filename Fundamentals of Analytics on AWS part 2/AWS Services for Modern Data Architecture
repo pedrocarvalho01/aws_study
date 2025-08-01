@@ -1,0 +1,132 @@
+AWS Services for Modern Data Architecture
+
+The key capability with a modern data architecture is unified governance. It ensures compliance in a unified way to secure, monitor, and manage access to data by streamlining the acquisition, processing, and transmission of data.
+
+
+
+> AWS services for scalable data lakes
+
+Amazon S3
+Amazon S3 is a scalable, high-speed, web-based cloud storage service designed for online backup and archiving of data and applications. You can store large amounts of data in Amazon S3, and it can handle any amount of data.
+
+AWS Lake Formation
+Lake Formation is used to easily build a secure and scalable data lake. Lake Formation helps you centrally secure and manage your data lakes in the cloud.
+
+AWS Glue Data Catalog
+This is a centralized metadata catalog for all data assets across various data sources. Quickly discover and search multiple AWS datasets without moving the data.
+
+
+> AWS services for purpose-built analytics
+
+Amazon Managed Service for Apache Flink
+Query and analyze streaming data using Apache Flink. This managed service helps you get started with Apache Flink to quickly build and run real-time stream processing applications.
+
+Amazon QuickSight
+QuickSight is a business analytics service that makes it easy to build visualizations, perform targeted analysis, and provide business intelligence at any time on any device. Business analysts can use the Athena or Amazon Redshift interactive SQL interface to power QuickSight dashboards with data in modern data architecture storage.
+
+Amazon OpenSearch Service
+OpenSearch Service is a fully managed service you can use to deploy, operate, and scale OpenSearch, a popular open source search and analytics engine. It offers easy-to-use APIs and real-time analytics capabilities to deliver fast search, visualizations, and dashboards for log analytics, application monitoring, and operational data workloads.
+
+Amazon Redshift
+Amazon Redshift is a cloud data warehouse. With federated queries, you can query and analyze data across operational databases, data warehouses, and data lakes. Amazon Redshift provides a powerful SQL capability designed for blazing-fast online analytical processing of very large datasets. Perform in-place querying of data in a data lake. You can also run Redshift SQL queries against massive amounts of data.
+
+Amazon EMR
+Amazon EMR is a highly distributed computing framework used to process vast amounts of data using open source tools. With Amazon EMR, you can run big data applications and petabyte-scale data analytics faster and at less than half the cost of on-premises solutions.
+
+Amazon SageMaker
+A fully managed ML service, SageMaker provides features to build, train, and deploy ML models. Data scientists can connect SageMaker to the Lake House storage layer and access training feature sets.
+
+Amazon Athena
+Use Athena for interactive querying, analyzing, and processing petabytes of data where it resides. With Athena, you can analyze data directly in Amazon S3 using standard SQL.
+
+Amazon RDS
+Amazon RDS is a managed relational database service that provides resizable capacity while automating time-consuming administration tasks like hardware provisioning, database setup, patching, and backups. It offers high availability and failover support for popular database engines like PostgreSQL, MySQL, MariaDB, Oracle, and SQL Server.
+
+Amazon Aurora
+Amazon Aurora is serverless and scalable MySQL and PostgreSQL compatible OLTP database. It is high performance, highly available, and fully managed. It has many integrations with other AWS services to perform analytics and extract insights.
+
+Amazon DynamoDB
+Amazon DynamoDB is a serverless NoSQL key-value database. It is fast, scalable, and fully managed. It is highly integrated with many AWS services and you can export table data to performance analytics and gain insights.
+
+
+> AWS services for unified data access
+
+AWS Glue
+AWS Glue is a fully managed ETL service that automates the difficult, time-consuming steps of data preparation for analytics. AWS Glue crawls data sources, identifies data formats, suggests schemas and transformations, and generates ETL code to run your data processing and loading jobs.
+
+Amazon Kinesis Data Firehose
+Kinesis Data Firehose is an ETL service that reliably prepares and loads streaming data into data lakes, data stores, and analytics services. You can stream data into Amazon S3 and convert data into required formats for analysis without building processing pipelines.
+
+
+
+> AWS services for unified governance
+
+Amazon DataZone
+Amazon DataZone helps organizations break down data silos and derive more value from their data. It provides purpose-built solutions to discover data across silos, catalog and build context around distributed data, apply machine learning to enrich data, and activate and share data at scale through fine-grained access controls.
+
+AWS Lake Formation
+Use Lake Formation to centrally manage your security, access control, and audit trails. You can get fine-grained row-level security for your data.
+
+
+
+> Modern data architecture on AWS
+
+A modern data architecture on AWS solves analytics challenges, delivers analytics and insights, and is high performance and cost effective. The following AWS services can be used to support the modern data architecture. 
+
+
+AWS services that support scalable data lakes are:
+
+Amazon S3 for scalable storage
+Amazon Glue for unified data access
+AWS Lake Formation for management and unified governance
+Amazon Athena for interactive analytics directly in S3 using SQL
+
+
+AWS services for purpose-built analytics can be:
+
+Amazon Redshift for cloud data warehousing
+Amazon EMR for big data applications and petabyte-scale data analytics
+Amazon Aurora for MySQL and PostgreSQL compatible OLTP databases
+Amazon DynamoDB for NoSQL key-value databases
+Amazon OpenSearch Service for open source search and analytics
+Amazon Sagemaker for building, training, and deploying ML models
+
+
+![The following diagram shows a modern data architecture using AWS services](image.png)
+
+
+
+
+NOTE:
+
+    Amazon Athena, Amazon QuickSight, and Amazon SageMaker can be used for purpose-built analytics and insights.
+
+    Amazon SageMaker is a fully managed machine learning (ML) service that provides features to build, train and deploy ML models.
+
+    Amazon Athena is provides interactive querying, analyzing, and processing petabytes of data where it resides. Athena makes it easier to analyze data directly in S3 using standard SQL.
+
+    Amazon QuickSight is business analytics service that makes it easy to build visualizations, perform targeted analysis, and provide business intelligence any time on any device.
+
+    Amazon AMB, Amazon EKS, Amazon Kuiper, and Amazon Prime can not be used for purpose-built analytics and insights.
+
+    Amazon AMB is a fully managed service to help you build resilient Web3 applications on both public and private blockchains.
+
+    Amazon EKS is a managed Kubernetes service to run Kubernetes in the AWS cloud and on-premises data centers.
+
+    Amazon Kuiper is not an AWS service. Project Kuiper is Amazon’s low Earth orbit (LEO) satellite broadband network.
+
+    Amazon Prime is a paid subscription service of Amazon which is available in various countries and gives users access to additional services otherwise unavailable or available at a premium to other Amazon customers.
+
+
+General Architecture
+
+![Modern data and analytics reference architecture on AWS](image-1.png)
+
+Streaming Data Architecture for AWS
+
+![Stream Architecture AWS](image-2.png)
+
+DataViz Archicteture
+
+![DataViz AWS Architecture](image-3.png)
+

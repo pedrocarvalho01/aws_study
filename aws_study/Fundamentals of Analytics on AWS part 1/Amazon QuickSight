@@ -1,0 +1,26 @@
+Amazone QuickSight
+
+Unified business intelligence at cloud-scale.
+
+Amazon QuickSight is a generative business intelligence (BI) and data visualization tool that helps you gain value from data through analytics. QuickSight streamlines the process of data analysis and visualization by offering a user-friendly interface to explore data, share insights, and create compelling visualizations. 
+
+By using Integrations with ML tools, you can display predictions and other ML insights within interactive dashboards. 
+
+Amazon QuickSight streamlines the process of data visualization and BI, making it more convenient for organizations to analyze and gain valuable insights from their data.
+
+
+Amazon QuickSight provides the following features:
+
+Conveniently create interactive dashboards, paginated reports, embedded analytics, and use natural language queries. 
+Supports integration with several data sources, including Amazon S3, Amazon Redshift, Amazon RDS, Amazon Athena, and third-party databases. 
+Can connect to on-premise data sources.
+Cleans, transforms, and shapes data before creating the visualizations 
+Combine multiple visualizations into interactive dashboards. 
+Integrates with Amazon SageMaker to incorporate ML models directly into visualizations. 
+
+
+![alt text](image-2.png)
+
+Amazon QuickSight connects with Amazon databases, data warehouses, and storage repositories. QuickSight users can prepare and create data sets for analysis, share these with analysis, and creates visualization of the data. These can can be shared as dashboards, in emails, and as embedded analytics.
+
+

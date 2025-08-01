@@ -1,0 +1,23 @@
+Amazon RDS
+
+Cloud-based relational database for convenient setup, operation, and scaling
+
+Companies with many relational databases spread all across their organizations might decide to migrate their on-premises databases into the cloud. Amazon RDS makes it convenient to set up, operate, and scale a relational database in the cloud.
+
+The service provides cost-efficient and resizable capacity while automating time-consuming administration tasks. Amazon RDS streamlines replication to enhance database availability and improve data durability.
+
+With Amazon RDS, you can build a highly efficient OLTP database. The service implements row-based indexing to achieve the right performance for transactional workloads.
+
+
+Amazon RDS provides the following features:
+
+Supports for database products you are familiar with (Amazon Aurora, MySQL, PostgreSQL, MariaDB, Oracle, and SQL Server)
+High availability, high throughput, and scalable storage
+Automated hardware provisioning and database setup
+Fully managed backups, software patching, automatic failure detection, and recovery
+Deployment of relational databases in the cloud or on-premises (Amazon RDS on Outposts).
+
+Conveniently deploy and scale relational databases in the cloud or on premises (Amazon RDS on Outposts).
+Flexible pay-per-use pricing to fit many application use cases.
+Fully-managed databases to save time, reduce complexity, and reduce expenses.
+

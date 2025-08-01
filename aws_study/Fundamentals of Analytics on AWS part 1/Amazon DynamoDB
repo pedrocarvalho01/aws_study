@@ -1,0 +1,26 @@
+Amazon DynamoDB
+
+Fast, flexible, fully managed NoSQL database for high performance at any scale
+
+Companies are not able to scale their NoSQL databases infrastructure effortlessly. Amazon DynamoDB solves NoSQL databases variety challenges. Amazon DynamoDB is the fully managed service used for NoSQL data storage and provides fast and predictable performance with seamless scalability.
+
+
+Amazon DynamoDB provides the following features:
+
+Fast, flexible, scalable single-digit millisecond performance NoSQL database service
+Unlimited throughput and storage
+Automatic multi-Region replication
+Secure data with encryption at rest, automatic backup, and restore
+Reliable single-digit millisecond performance and up to 99.999% availability
+
+Amazon DynamoDB offers the following benefits:
+
+Straightforward to get started and use
+Fully managed, serverless and highly scalable
+Built-in availability, durability, and fault tolerance that cannot be turned off
+Active-active data replication for multi-Region resiliency
+Security at code level and encryption of data at-rest
+
+
+You can export Amazon DynamoDB table data to numerous other AWS services for storage, normalization, analysis, and montoring.
+

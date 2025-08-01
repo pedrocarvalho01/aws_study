@@ -1,0 +1,22 @@
+Amazon MSK
+
+Fully managed, highly available Apache Kafka service
+
+With Amazon MSK, you can process high-velocity data streams with convenience and reliability. It is a fully managed service that helps you build and run applications that use Apache Kafka for real-time streaming and event-driven architectures. 
+
+Apache Kafka is an open-source, high performance, fault-tolerant, and scalable stream-processing platform designed to process real-time data sources. 
+
+Amazon MSK provides the following features:
+
+Provisions servers, configures Apache Kafka clusters, and replaces servers when they fail
+Orchestrates server patches and upgrades
+Architects clusters for high availability and ensures data is durably stored and secured
+Sets up monitoring and alarms
+Runs scaling to support load changes
+Provides the operations for creating, updating, and deleting Apache Kafka clusters
+
+Amazon MSK streamlines large-scale data streaming analysis, using Apache Kafka platforms on Amazon EC2 clusters. You can process and analyze real-time data streams for content producers and other distribution channels.
+
+
+By providing a fully managed and scalable Apache Kafka service for processing high-velocity data streams
+Amazon MSK helps organizations address data velocity challenges by offering a fully managed and scalable Apache Kafka service. This provides efficient processing of high-velocity data streams. Businesses can ingest, process, and analyze data in real time, making it a valuable tool for handling data velocity. 

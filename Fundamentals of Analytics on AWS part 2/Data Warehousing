@@ -1,0 +1,16 @@
+Data Warehousing
+
+A data warehouse is a central repository of information that is specially designed for analytics.
+
+Data flows into a data warehouse from business applications, databases, and other sources. Data warehouse users access the data through business intelligence (BI) tools, SQL clients, and other analytics applications.
+
+Amazon Redshift can help organizations set up and deploy a new data warehouse in minutes. It’s built to store and query datasets ranging from gigabytes to petabytes in size. Amazon Redshift provides a cloud-based, scalable, secure environment for your data warehouse.
+
+Amazon Redshift provides fast query performance through columnar storage, running parallel queries, and advanced caching. Performance tuning features like workload management further boost throughput.
+
+Amazon Redshift can easily query data across all your data stores. Amazon Redshift can query an Amazon S3 data lake and write back data to the data lake in open formats.
+
+Amazon Redshift has built-in support for zero-ETL. Zero-ETL is a set of integrations that eliminates or minimizes the need to build ETL data pipelines.
+
+Zero-ETL instantly duplicates data from the transactional database to the data warehouse. The duplication mechanism uses change data capture (CDC) techniques built into the data warehouse.
+

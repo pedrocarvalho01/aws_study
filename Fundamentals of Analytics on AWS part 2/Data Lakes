@@ -1,0 +1,34 @@
+Data Lakes
+
+A data lake is a centralized repository that an organization can use to store data at scale, both structured and unstructured, in its original format.
+
+Data lakes ingest raw data from various sources such as databases, sensors, social media, documents, and applications. 
+
+On AWS, a data lake can be comprised of several integrated services. Amazon Simple Storage Service, or Amazon S3, stands as its cornerstone, handling the storage of diverse data types in their raw forms. 
+
+Complementing Amazon S3, AWS Glue and Amazon EMR can analyze raw data to detect patterns. Then, they can automate the extract-transform-load, or ETL, processes, ensuring seamless movement and transformation of data.
+
+
+An AWS data lake architecture generally consists of Amazon S3 as the primary data store, where data from various sources is collected and stored in its original format. 
+
+You can use AWS Glue crawl, catalog, and extract schema from the diverse data. 
+
+Use additional AWS services like AWS Lambda, Amazon Kinesis, and Amazon EMR to process, transform, and analyze the data in the data lake.
+
+
+>> The challenges of building a data lake can be addressed using AWS Lake Formation. 
+
+Lake Formation is a managed service that simplifies building, securing, and managing data lakes. It automates ingesting, cataloging, cleaning, and transforming data from diverse sources into a data lake on Amazon S3.
+
+
+Lake Formation provides the following key benefits:
+
+Fully managed serverless services
+Data lake developed in days, instead of weeks or months
+Low cost
+Streamlined permission management
+Monitored and audited access to verify compliance
+Data sharing
+Integration with many analytics and machine learning tools
+
+

@@ -1,0 +1,23 @@
+Amazon Glue DataBrew
+
+Clean and normalize data faster and more efficiently.
+
+It is a visual data preparation tool that helps data analysts and data scientists clean and normalize data to prepare it for analytics and ML.
+
+With AWS Glue DataBrew, you can to visually map the lineage of your data to understand the various data sources and transformation steps that the data has been through.
+
+AWS Glue DataBrew gives prebuilt transformations to automate data preparation tasks, all without the need to write any code.
+
+After your data is ready, you can immediately use it for analytics and ML projects. You only pay for what you use—no upfront commitment.
+
+
+
+AWS Glue DataBrew provides the following features:
+
+Connects directly to AWS services, including Amazon S3, Amazon Redshift, AWS Lake Formation, Amazon Aurora, and Amazon RDS
+Over 250 prebuilt transformations to automate data preparation tasks using no-code
+Automate filtering anomalies, convert data to standard formats, and correct invalid values
+
+
+AWS Glue DataBrew helps you to explore your data that connects directly from your data lake, data warehouses, and databases. You can choose from over 250 prebuilt transformations in DataBrew to automate data preparation tasks.
+

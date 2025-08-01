@@ -1,0 +1,23 @@
+Amazon Athena
+
+Analyze petabyte-scale data where it lives.
+
+Amazon Athena is a serverless, interactive analytics service built on open-source frameworks.
+
+Athena helps solve data value challenges so you can conveniently query and analyze data stored in Amazon S3 using standard SQL queries. Athena is designed for interactive analytics, running queries, and getting results in real time.
+
+This is especially valuable for one-time queries and exploratory data analysis. 
+
+
+Amazon Athena provides the following features:
+
+Provides a streamlined, flexible way to analyze petabytes of data without the need to set up and manage infrastructure 
+Saves query history and results, making it convenient to review past queries, analyze past performance, and troubleshoot discrepancies
+ Integrates out-of-the-box with AWS Glue
+Controls access to data by using IAM policies
+
+
+With Amazon Athena, you can query data where it lives, including data lakes, data warehouses, and big data frameworks. Amazon Athena integrates with ML tools, analysis applications, and visualization applications.
+
+
+

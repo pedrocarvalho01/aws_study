@@ -1,0 +1,23 @@
+Amazon EMR
+
+Big data solution for petabyte-scale data processing, interactive analytics, and ML
+
+Amazon EMR provides the following features:
+
+Runs big data applications and petabyte-scale analytics quickly
+Less than half the cost of on-premises solutions
+Seamlessly integrates with Amazon SageMaker
+Performs machine learning tasks on large datasets
+Uses open-source big data frameworks (Spark, Hadoop, HBase, Hive, Hudi, Presto) to distribute data processing tasks
+Uses parallel processing capabilities to ensure that data can be ingested, transformed, and analyzed rapidly
+
+
+![alt text](image.png)
+
+Use Amazon EMR for processing massive data sets on parallelized compute clusters, including Amazon EC2 instances, Amazon Elastic Kubernetes Service (Amazon EKS) clusters, and AWS Outposts on premises. Amazon EMR integrates with Amazon ML services, and can also be used in event-initiated, serverless workflows.
+
+
+Streamline collection and processing data for big data workloads.
+
+Amazon EMR helps you focus on transforming and analyzing your data so you don't have to worry about managing infrastructure. Amazon EMR is a hands-on approach to creating your data pipeline and requires your team to have strong technical know-how. You can create a more customized pipeline to fit your business needs.
+

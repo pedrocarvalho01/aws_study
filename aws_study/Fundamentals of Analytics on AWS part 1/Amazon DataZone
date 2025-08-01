@@ -1,0 +1,18 @@
+Amazon DataZone
+
+Share data across your organization with built-in governance.
+
+Amazon DataZone is a data management service to catalog, discover, govern, share, and analyze your data. 
+
+Amazon DataZone provides the following features:
+
+Search for published data and request access to work on projects.
+Collaborate with project teams through data assets.
+Manage and monitor data assets across projects.
+Ensure the right data is accessed with a governed workflow.
+Access analytics with a personalized view for data assets through a web-based application or API.
+
+
+Amazon DataZone integrates with Amazon Redshift and AWS Lake Formation to provide access control. Self-service data subscriptions make it convenient for data consumers to discover, access, collaborate, and consume data. You can use analytics tools such as Amazon Athena query editor and the Amazon Redshift query editor.
+
+

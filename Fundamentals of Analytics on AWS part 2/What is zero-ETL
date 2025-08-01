@@ -1,0 +1,7 @@
+What is zero-ETL?
+
+https://aws.amazon.com/what-is/zero-etl/
+
+Zero-ETL is a set of integrations that minimizes the need to build ETL data pipelines. Extract, transform, and load (ETL) is the process of combining, cleaning, and normalizing data from different sources to get it ready for analytics, artificial intelligence (AI) and machine learning (ML) workloads. Traditional ETL processes are time-consuming and complex to develop, maintain, and scale. Instead, zero-ETL integrations facilitate point-to-point data movement without the need to create ETL data pipelines. Zero-ETL can also enable querying across data silos without the need for data movement. 
+
+

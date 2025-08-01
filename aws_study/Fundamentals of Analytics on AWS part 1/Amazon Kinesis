@@ -1,0 +1,14 @@
+Amazon Kinesis
+
+Cost-effective service to processes and analyze streaming data at any scale as a fully managed service
+
+Amazon Kinesis provides the following features:
+
+Collects, processes, and analyzes real-time streaming data 
+Helps you receive timely insights and react quickly to new information
+Makes it convenient to capture, process, and store data streams at any scale
+
+Amazon Kinesis Data Streams ingests and stores data from real-time streams so it can be prepared for analysis by downstream services. Amazon Kinesis Data Streams works with AWS Lambda to create event-driven, serverless workflows.
+
+
+

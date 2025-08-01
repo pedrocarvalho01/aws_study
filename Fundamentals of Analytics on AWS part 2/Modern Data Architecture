@@ -1,0 +1,18 @@
+Modern Data Architecture
+
+A modern data architecture removes the boundaries between disparate systems and seamlessly integrates the data lake, data warehouse, and purpose-built data stores. 
+
+Modern data architecture aims to provide data insights, analytics, reporting, machine learning, and AI by efficiently processing large volumes of diverse data from multiple sources. It uses cloud infrastructure and modern big data tools like data lakes, stream processing, and cloud warehouses to ingest, store, process, and analyze data at scale. It also optimizes for speed, flexibility, and cost efficiency.
+
+Efficiently managing and analyzing data at scale requires thoughtful architecture strategies to avoid unnecessary data movement that can incur substantial costs and latency.
+
+
+
+Data mesh architecture for data sharing
+
+A data mesh is a decentralized data architecture and governance model that treats data as a product. A data mesh architecture consists of self-serve data platforms provisioned by domain or business unit teams. 
+
+AWS implements the data mesh pattern through Amazon DataZone. This service helps organizations manage, govern, and share data assets across AWS, on-premises sources, and third-party sources.
+
+Amazon DataZone integrates with various AWS services. It can publish data assets from sources like AWS Glue Data Catalog, Amazon Redshift, and Amazon S3 into the Amazon DataZone catalog.
+

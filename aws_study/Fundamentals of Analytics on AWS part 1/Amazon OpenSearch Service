@@ -1,0 +1,23 @@
+Amazon OpenSearch Service
+
+Real-time search, monitoring, and analysis of business and operational data
+
+Amazon OpenSearch Service makes it convenient to perform interactive log analytics, real-time application monitoring, and website search.
+
+OpenSearch is an open source, distributed search and analytics suite for a broad set of use cases. OpenSearch provides a fast and highly scalable system for exploring and visualizing data, with convenient OpenSearch Dashboards.
+
+Amazon OpenSearch Service supports integration with streaming data from Amazon S3 buckets, Amazon Kinesis Data Streams, and DynamoDB Streams.
+
+
+Amazon OpenSearch Service offers the following features:
+
+Analyze activity logs for customer facing applications or websites.
+Analyze product usage data coming from other services and systems.
+Analyze social media sentiments, CRM data, and find trends for your organization or service.
+Monitor usage for mobile applications.
+
+Amazon OpenSearch Service offers the following benefits:
+
+Use ML to detect anomalies in real time, autotune your clusters, and personalize your search results.
+Quickly search and analyze your unstructured and semistructured data to effortlessly find what you need.
+Eliminate operational overhead and reduce cost with automated provisioning, software installation, patching, storage tiering, and more.

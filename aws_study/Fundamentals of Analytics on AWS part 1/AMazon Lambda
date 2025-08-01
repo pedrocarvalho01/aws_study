@@ -1,0 +1,10 @@
+Amazon Lambda
+
+Serverless, event-driven compute service that lets you run code without provisioning or managing servers
+
+Lambda runs code in response to events, such as changes to data in an Amazon S3 bucket or updates in a DynamoDB table. Events and changes in data can generate quick responses, without the need to manage infrastructure.
+
+Lambda provides the following features:
+
+Promotes an event-driven architecture, so you can design applications that respond to data changes, user interactions, or other events
+Builds responsive systems that react to changes in data velocity without the need for constant monitoring or intervention

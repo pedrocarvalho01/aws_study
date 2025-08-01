@@ -1,0 +1,20 @@
+Amazon Glue
+
+Prepare and integrate all your data at any scale.
+
+AWS Glue is a serverless data integration and managed ETL service. This service provides a more streamlined experience than Amazon EMR. 
+
+AWS Glue makes it convenient to clean and normalize data directly from data lakes, data warehouses, and databases. 
+
+
+AWS Glue provides the following features:
+
+Serverless, scalable, high-performing data integration service from multiple sources
+Highly integrated with many AWS services
+Supports multiple workloads, including batch, micro-batch, and streaming
+Rule recommendations
+Built-in data quality rules and actions
+Data Quality Definition Language (DQDL)
+
+
+AWS Glue can run your ETL jobs as new data arrives. For example, you can configure AWS Glue to initiate your ETL jobs to run as soon as new data becomes available in Amazon S3.
